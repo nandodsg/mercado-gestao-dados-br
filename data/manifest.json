@@ -1,41 +1,41 @@
 {
   "contrato": "v1",
-  "gerado_em": "2026-11-23T06:36:55.483Z",
+  "gerado_em": "2026-11-30T06:36:55.606Z",
   "contagens": {
-    "vagas": 130,
-    "requisitos": 1941,
-    "benchmarks": 517
+    "vagas": 131,
+    "requisitos": 1962,
+    "benchmarks": 520
   },
   "arquivos": {
     "vagas.csv": {
-      "sha256": "fefa66eb776419f32d51aa97b2d85e7ccf07fe12ead223d9a6b5e4cd8b92e685",
-      "linhas": 130
+      "sha256": "6cc6771f4fdadd91b27f8d8affb5fa2520b6d448a94169c4184c8d22726a1784",
+      "linhas": 131
     },
     "requisitos.csv": {
-      "sha256": "ef3851316c4876ef37d6e2be0b92679ffc8e6d6a331e34ddc25ea8c94bcdcbb7",
-      "linhas": 1941
+      "sha256": "988894effe016b0bd7685c62fc62e6a48811abc04c51fe56c06ed34ad131955f",
+      "linhas": 1962
     },
     "benchmarks.csv": {
-      "sha256": "115ae807f94b454eb23edc2a2d338d339bfbe243d1c5a1c1789177896b035caa",
-      "linhas": 517
+      "sha256": "c8c13a4d056dd26b63c62822589011ea6193606b05b8ef56f072ea2f5d1a6651",
+      "linhas": 520
     },
     "rotulos.csv": {
-      "sha256": "b63f5a2ef3cd7d35a6d2203110c80927e195b7c01978b38bfc833b218d474a9a",
-      "linhas": 3026
+      "sha256": "156e32b2c301209c57aa23558606378bf09e88b3a137f8e334543e3faa2f7f77",
+      "linhas": 3057
     },
     "empresas.csv": {
-      "sha256": "96a2f241de221eef84795724efd427e8fb65f547521849368d10a5b621da277d",
-      "linhas": 113
+      "sha256": "08b0ad67630e988245282b2d69aa35d011a0dade032497c1c0bd1ae81a2fcd9c",
+      "linhas": 114
     }
   },
   "cobertura": {
-    "linhas": 3026,
-    "rotuladas": 3026
+    "linhas": 3057,
+    "rotuladas": 3057
   },
   "execucoes_privadas": {
     "classificacao": {
-      "rodadas": 8,
-      "concluidas": 7,
+      "rodadas": 9,
+      "concluidas": 8,
       "interrompidas": 1
     },
     "verificacoes_sem_mudanca": 1
