@@ -68,8 +68,6 @@ em 48% (30 de 63) das de gerência (p = 0,589). Cerca de metade dos anúncios pe
 
 ## 5. IA já está na maioria das vagas, mais como tarefa do que como pré-requisito
 
-> ⚠ **Não se sustenta nesta publicação**: a direção abaixo mudou com o dado novo; o texto espera revisão.
-
 Algum item de IA (ciência de dados e ML, IA aplicada ao negócio, IA generativa, agentes, MLOps, governança de
 IA) aparece em 65% (85 de 130) das vagas: 53% (31 de 59) em coordenação e 75% (47 de 63) em gerência.
 
