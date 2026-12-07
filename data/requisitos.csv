@@ -1,4 +1,22 @@
 id_publico,ordem,texto
+00b43248a8c0,1,"Act as a strategic thought partner for Oncology, supporting local and regional brand teams with insights that shape pre‑launch strategies and portfolio growth opportunities"
+00b43248a8c0,2,"Translate integrated data, analytics, and customer insights into clear, actionable recommendations … for brand leadership and senior executives"
+00b43248a8c0,3,Partner closely with the Latam South leadership team to identify cross‑portfolio opportunities and enable data‑driven decision making
+00b43248a8c0,4,"Act as an ambassador for advanced analytics and digital innovation … promoting the adoption of AI, forecasting, and analytics solutions"
+00b43248a8c0,5,"Support long‑range forecasting, helping teams project 5‑year sales scenarios"
+00b43248a8c0,6,Foster a data-driven culture and ensure all activities are executed in full compliance with internal policies and ethical standards
+00b43248a8c0,7,"Strong business acumen in high‑cost, high‑specialty pharma markets"
+00b43248a8c0,8,Advanced analytics and insights translation
+00b43248a8c0,9,Change leadership and adoption mindset
+00b43248a8c0,10,"8+ years of experience in Business Analytics, Customer Insights, Marketing, Commercial Strategy, or related roles, including prior experience in managerial or leadership positions"
+00b43248a8c0,11,"Experience in the pharmaceutical or healthcare industry, preferably in Oncology and high‑cost markets"
+00b43248a8c0,12,Proven experience partnering with senior leadership teams and influencing business decisions
+00b43248a8c0,13,Experience working in regional or multi-country environments
+00b43248a8c0,14,Advanced English (written and spoken); Spanish and Portuguese highly desirable
+00b43248a8c0,15,"Team Management, Developing Others, Inclusive Leadership"" (preferred)"
+00b43248a8c0,16,"Data Governance, Data Privacy Standards, Data Quality"" (preferred)"
+00b43248a8c0,17,"Business Intelligence (BI), Data Visualization, Performance Measurement"" (preferred)"
+00b43248a8c0,18,"AI solution evaluation"" (preferred)"
 00befd7bbe84,1,"no mínimo uma certificação de cada grupo"" — Grupo 1: PMP, PMI-ACP, CSM, PAL I, EXIN/DASM/CASM"
 00befd7bbe84,2,"Grupo 2: IBM Data Science, Azure AI Engineer, TensorFlow Developer, GCP Professional Data Engineer, AWS ML Specialty"
 00befd7bbe84,3,Domínio de Python e SQL
@@ -347,6 +365,21 @@ id_publico,ordem,texto
 2356fcd62fea,19,"Atuação próxima a times de Produto, Design e Engenharia"
 2356fcd62fea,20,"Conhecimento em governança de dados, qualidade, catálogo ou data lineage"
 2356fcd62fea,21,Experiência em estruturar times ou processos de analytics em contextos de crescimento
+28a8cdd17cd4,1,"Coordenar a rotina dos analistas seniores, assegurando a qualidade das entregas, o cumprimento dos prazos e a evolução técnica da equipe"" / ""feedbacks estruturados e planos de crescimento"
+28a8cdd17cd4,2,"Distribuir e priorizar demandas, gerenciar a capacidade operacional e atuar na remoção de gargalos"
+28a8cdd17cd4,3,"Supervisionar a elaboração de análises de mercado, cenários competitivos e monitoramento de players do setor de energia elétrica"
+28a8cdd17cd4,4,"Identificar tendências regulatórias, concorrenciais e de demanda, acompanhando publicações da CCEE, ANEEL, EPE e demais fontes setoriais"
+28a8cdd17cd4,5,Assegurar o rigor metodológico das análises e traduzir dados complexos em informações e recomendações acionáveis
+28a8cdd17cd4,6,"Impulsionar a maturidade analítica da área por meio do desenvolvimento de painéis, indicadores e visões de mercado"
+28a8cdd17cd4,7,"Atuar como principal ponto de contato da área com as equipes Comercial, Marketing e demais stakeholders internos… traduzindo-as em demandas analíticas para o time"
+28a8cdd17cd4,8,"Apresentar resultados, análises e recomendações de forma clara e assertiva para diferentes públicos"
+28a8cdd17cd4,9,"Desenvolver e aprimorar processos, metodologias e fluxos de trabalho, identificando oportunidades de automação e padronização das entregas"
+28a8cdd17cd4,10,"Apoiar a gestora na construção da visão estratégica da área, no relacionamento com stakeholders e no desdobramento de projetos"
+28a8cdd17cd4,11,"Experiência prévia em áreas correlacionadas ao comercial, análise de mercado, business intelligence, estratégia ou consultorias"
+28a8cdd17cd4,12,"Capacidade analítica sólida: interpretação de dados, cenários e métricas de mercado associados ao negócio"
+28a8cdd17cd4,13,Habilidade de síntese: transformar análises complexas em documentos executivos e apresentações
+28a8cdd17cd4,14,Domínio de Excel/Google Sheets avançado
+28a8cdd17cd4,15,conhecimento de Power BI ou ferramentas de visualização e Databricks
 28eb0d792bf1,1,Experiência anterior em liderança de times de desenvolvimento de software para produtos digitais
 28eb0d792bf1,2,"Background técnico forte (ex-desenvolvedor ou arquiteto) com capacidade para discutir arquitetura de software, integrações e boas práticas de engenharia"
 28eb0d792bf1,3,"Vivência em melhoria de processos, produtos ou serviços"
@@ -447,6 +480,21 @@ id_publico,ordem,texto
 39f7c53fa832,11,"Atuar em parceria com as áreas … produtividade, eficiência e qualidade operacional"
 39f7c53fa832,12,"Desenvolver e engajar equipes de alta performance"" + ""Experiência em gestão e desenvolvimento de equipes"
 39f7c53fa832,13,O(a) profissional responderá diretamente à Diretoria de Operações
+3ba8a0e95434,1,Imprescindível também ter experiencia direta em liderança e gestão de times de Engenharia de Dados
+3ba8a0e95434,2,Experiência sólida em Engenharia / Arquitetura de Dados
+3ba8a0e95434,3,"Vivência na condução de migrações de plataformas, ambientes ou bases de dados de alta complexidade"" · ""Liderar a migração de ambientes e soluções de dados de GCP para Databricks"
+3ba8a0e95434,4,Conhecimento de Databricks e Delta Lake
+3ba8a0e95434,5,"Conhecimento de GCP e/ou AWS"" · ""Experiência com arquiteturas e ambientes cloud"
+3ba8a0e95434,6,"Experiência com Python, PySpark e SQL"
+3ba8a0e95434,7,"Conhecimento de ferramentas de orquestração de dados, como Airflow"
+3ba8a0e95434,8,Realizar capacity planning e apoiar a priorização de demandas e projetos da área
+3ba8a0e95434,9,"Conduzir projetos estratégicos e de alta complexidade"" · ""Experiência na condução de projetos críticos de dados, envolvendo múltiplas áreas e dependências"
+3ba8a0e95434,10,Atuar na evolução da arquitetura e na definição e disseminação de boas práticas de Engenharia de Dados
+3ba8a0e95434,11,"Identificar e gerenciar riscos, dependências, impedimentos e planos de ação"
+3ba8a0e95434,12,"Trabalhar de forma próxima a times de Arquitetura, Segurança da Informação, Cyber Security, DevEx…"" · ""Articular decisões e dependências com diferentes stakeholders"" · ""Boa capacidade de comunicação, influência e articulação"
+3ba8a0e95434,13,"Gerenciar a interação com parceiros estratégicos e fornecedores de tecnologia"" · diferencial ""gestão e articulação com grandes parceiros de tecnologia e fornecedores externos"
+3ba8a0e95434,14,"Diferencial: ""transformação ou modernização de plataformas de dados em ambientes regulados"" · ""Vivência no setor financeiro"
+3ba8a0e95434,15,"Diferencial: ""iniciativas envolvendo requisitos regulatórios e interação com áreas responsáveis pelo relacionamento com órgãos reguladores"
 3ca7df38280f,1,"Experiência sólida em People Analytics, Analytics, Business Intelligence, Data ou áreas correlatas"
 3ca7df38280f,2,Experiência liderando equipes multidisciplinares e projetos de transformação
 3ca7df38280f,3,Forte capacidade analítica aliada à visão estratégica de negócio
@@ -596,6 +644,22 @@ id_publico,ordem,texto
 466d49f86cce,18,"Lead Channel Centricity, integrating customer classification, distribution and market insights"
 466d49f86cce,19,"Advance predictive analytics, AI and intelligent automation"
 466d49f86cce,20,driving performance and capability development
+46f3431d99d0,1,Necessário experiência em liderança ou coordenação de equipes técnicas
+46f3431d99d0,2,Liderar a estratégia corporativa de dados
+46f3431d99d0,3,"Conhecimento sobre arquitetura de dados, engenharia de dados, ferramentas de BI"
+46f3431d99d0,4,Conhecimento em governança de dados e qualidade da informação
+46f3431d99d0,5,"Coordenar Governança de Dados, Qualidade, Metadados e MDM"
+46f3431d99d0,6,"Coordenar o Comitê de Governança de Dados"" · ""Definir políticas, normas e processos"" · ""Garantir a definição e atuação dos Data Owners e Data Stewards"
+46f3431d99d0,7,"Atuar como elo entre negócio, TI, Analytics, Segurança da Informação e LGPD"
+46f3431d99d0,8,Acompanhar os OKRs de Governança de Dados
+46f3431d99d0,9,"Estruturar indicadores de qualidade, uso e valor dos dados"
+46f3431d99d0,10,Promover programas de capacitação e cultura de dados
+46f3431d99d0,11,"Avaliar novas tecnologias, arquiteturas e soluções de infraestrutura…"" · ""Coordenar projetos de implantação, expansão, modernização ou migração de ambientes tecnológicos"
+46f3431d99d0,12,"Participar do planejamento dos investimentos e despesas da área, acompanhando orçamento, contratos…"" · ""Participar da definição de escopo, avaliação técnica, contratação e renovação de soluções"" · ""Acompanhar contratos, níveis de serviço… com fornecedores"" · ""Avaliar propostas técnicas e comerciais"
+46f3431d99d0,13,"Monitorar licenças, garantias, contratos, renovações e demais recursos necessários à sustentação da infraestrutura tecnológica"" · ""Definir e acompanhar indicadores de disponibilidade, desempenho, capacidade, segurança, suporte, incidentes e continuidade dos serviços"
+46f3431d99d0,14,"Assegurar o cumprimento das políticas… de segurança"" · ""Identificar riscos tecnológicos e operacionais… controles preventivos"
+46f3431d99d0,15,"Apoiar auditorias internas e externas, disponibilizando informações, evidências…"
+46f3431d99d0,16,"Garantir a atualização da documentação técnica dos ambientes, configurações, arquiteturas, procedimentos, fluxos de contingência"
 4716e757d303,1,Experiência sólida na liderança de times técnicos
 4716e757d303,2,Experiência consistente em arquitetura e produtização de modelos de Machine Learning e agentes de Inteligência Artificial
 4716e757d303,3,"Domínio de ferramentas e práticas de MLOps e LLMOps, incluindo MLflow, Kubeflow, LangChain e bancos vetoriais"
@@ -1049,6 +1113,18 @@ id_publico,ordem,texto
 7dea21fa25b5,15,"*Diferencial:* ""Vivência em plataformas de dados **globais ou multi-mercado**, em grande escala"
 7dea21fa25b5,16,"*Diferencial:* ""ecossistemas MarTech, como **CDPs, CRMs** e ferramentas de automação de marketing"
 7dea21fa25b5,17,"*Diferencial:* ""plataformas digitais de produto e como a engenharia de dados habilita campanhas, segmentação de audiência e ciclo de vida do consumidor"
+7e97154ee2e2,1,"Liderar e desenvolver equipes de CRM, Campanhas e Dados, além da gestão de parceiros"
+7e97154ee2e2,2,"Gerenciar backlog, prioridades, prazos e qualidade das entregas"
+7e97154ee2e2,3,"Desenvolver estratégias de CRM Omnichannel, com foco em aquisição, retenção, fidelização, recorrência e aumento do LTV"
+7e97154ee2e2,4,"Estruturar e otimizar jornadas automatizadas de relacionamento por E-mail, SMS, WhatsApp e Push"
+7e97154ee2e2,5,"Desenvolver análises de comportamento do consumidor, segmentação de clientes, recompra e churn"
+7e97154ee2e2,6,"Transformar dados e pesquisas em insights estratégicos para as áreas de Marketing, Comercial, Estilo e Produto"
+7e97154ee2e2,7,"Coordenar indicadores de Customer Experience (CX) e NPS, propondo melhorias na jornada do cliente"
+7e97154ee2e2,8,"Implementar testes A/B, grupos de controle e análises de incrementalidade para mensuração dos resultados"
+7e97154ee2e2,9,Desenvolver relatórios de performance e apresentações executivas para diretorias e C-Level
+7e97154ee2e2,10,"Atuar como parceiro estratégico das áreas de Negócio, Tecnologia, Marketing, Comercial e Operações"
+7e97154ee2e2,11,"visão estratégica, perfil analítico, experiência em gestão de pessoas, forte orientação a resultados"
+7e97154ee2e2,12,"domínio de estratégias de CRM, CX, Insights e cultura Data-Driven"
 7fa1bc679668,1,"Liderar a área de Modelagem Analítica para Antifraude e PLDFT, sendo responsável pela estratégia e evolução do portfólio de modelos"
 7fa1bc679668,2,"Sólida experiência em gestão de pessoas, liderança de equipes de Modelagem Analítica, Ciência de Dados e Inteligência Artificial"
 7fa1bc679668,3,"Conhecimento avançado do ciclo de vida de modelos analíticos, incluindo desenvolvimento, governança, monitoramento, gestão de performance, implantação em produção e integração com áreas de Engenharia de Dados e Desenvolvimento de Sistemas"
@@ -1106,6 +1182,19 @@ id_publico,ordem,texto
 84289d6a3888,11,"Desejável — ""Familiaridade com Power BI e Databricks"
 84289d6a3888,12,"Desejável — ""Conhecimento em Python, JSON e tecnologias correlatas"
 84289d6a3888,13,"Desejável — ""Vivência em soluções de dados e inteligência artificial"
+845d7f05a79b,1,"Experiência em People Analytics, HR Analytics ou projetos de dados aplicados à gestão de pessoas"
+845d7f05a79b,2,"Vivência na estruturação de indicadores, bases de dados, dashboards e análises, com domínio de ferramentas como Power BI e Excel"
+845d7f05a79b,3,"Estruturar bases de dados, indicadores, dashboards e análises estratégicas aplicadas à gestão de pessoas"
+845d7f05a79b,4,"Experiência em projetos de inovação, melhoria de processos, automação ou transformação digital"
+845d7f05a79b,5,"Conhecimento ou experiência na aplicação de inteligência artificial, agentes de IA e soluções tecnológicas em RH"
+845d7f05a79b,6,Vivência em liderança ou desenvolvimento de equipes e capacidade de articulação com diferentes níveis organizacionais
+845d7f05a79b,7,"Desenvolver e orientar a equipe, estabelecendo processos, prioridades e modelos de trabalho para a nova estrutura"
+845d7f05a79b,8,"Disseminar uma cultura data-driven, orientando e engajando lideranças no uso de dados"
+845d7f05a79b,9,Transformar dados quantitativos e qualitativos em diagnósticos e recomendações que apoiem a tomada de decisão das lideranças
+845d7f05a79b,10,"Identificar tendências de mercado, novas práticas e oportunidades de inovação para a evolução dos processos de RH"
+845d7f05a79b,11,"Comunicação estruturada, com capacidade de traduzir dados e análises em recomendações claras e fundamentadas"
+845d7f05a79b,12,Familiaridade com metodologias ágeis e mentalidade de experimentação e melhoria contínua
+845d7f05a79b,13,Liderança inspiradora e por influência
 84ab51944e63,1,Experiência sólida em gestão de grandes equipes e atuação transversal em empresas
 84ab51944e63,2,"Background em estratégia, business ou planejamento, com forte capacidade de gerar insights de impacto"
 84ab51944e63,3,"Liderar, desenvolver e inspirar uma equipe ampla e diversa, garantindo (…) crescimento individual"
@@ -1898,6 +1987,21 @@ f05442a27a90,10,"plataformas de dados em cloud"" · ""integração entre sistema
 f05442a27a90,11,"dashboards e apoio à tomada de decisão"" · ""padronizar métricas entre áreas"
 f05442a27a90,12,"comunicação… áreas não técnicas"" · ""ponte entre dados e decisões"
 f05442a27a90,13,"Dif.: espanhol · cert. Databricks · BigQuery · dados de CRM/marketing · múltiplas unidades · métricas (churn, conversão) · IA/ML · automação"
+f0b8efde3f31,1,"Experiência consolidada em liderança de times de engenharia de dados, especialmente em ambientes de média e alta complexidade"
+f0b8efde3f31,2,"Liderar times de engenharia de dados, promovendo desenvolvimento de lideranças, evolução técnica e alta performance"
+f0b8efde3f31,3,"Vivência sólida em arquitetura de dados, incluindo data lake, data warehouse, ETL/ELT e pipelines escaláveis"
+f0b8efde3f31,4,"Experiência com plataformas cloud, como AWS, GCP ou Azure, e ferramentas modernas de dados"
+f0b8efde3f31,5,"Conhecimento em modelagem, qualidade e governança de dados"
+f0b8efde3f31,6,Experiência com grandes volumes de dados e ambientes distribuídos
+f0b8efde3f31,7,"Vivência com práticas modernas de engenharia, incluindo versionamento, testes, observabilidade e documentação"
+f0b8efde3f31,8,"Estruturar e fortalecer práticas de governança de dados, incluindo segurança, qualidade, compliance e observabilidade"
+f0b8efde3f31,9,"Capacidade de conectar decisões técnicas ao impacto de negócio, com visão estratégica e foco em resultados"
+f0b8efde3f31,10,"Gerenciar prioridades técnicas e estratégicas, equilibrando escalabilidade, custo, performance e impacto de negócio"
+f0b8efde3f31,11,"Experiência com dados para analytics, BI e/ou machine learning"
+f0b8efde3f31,12,"Apoiar projetos de analytics avançado e inteligência artificial, garantindo bases robustas e escaláveis"
+f0b8efde3f31,13,"Forte capacidade de liderança, influência e colaboração com múltiplos stakeholders"
+f0b8efde3f31,14,"Promover uma cultura data-driven, facilitando acesso e consumo de dados"
+f0b8efde3f31,15,"Diferencial: experiência em healthtechs, empresas orientadas a produto digital ou ambientes de alta escala"
 f27f69441aea,1,"Sólida experiência liderando projetos de Inteligência Artificial, Analytics ou Automação Inteligente"
 f27f69441aea,2,"Vivência prática na definição de estratégias digitais, roadmap tecnológico e governança de dados/IA"
 f27f69441aea,3,Experiência comprovada em liderança de equipes multidisciplinares e gestão de fornecedores de tecnologia
@@ -1910,6 +2014,24 @@ f27f69441aea,9,"Gerenciar investimentos, fornecedores e custos operacionais, com
 f27f69441aea,10,"Promover a adoção responsável da IA garantindo escalabilidade, inovação e resultados mensuráveis"
 f27f69441aea,11,"*Desejável:* ""Experiência na gestão de projetos de IA, inovação e transformação digital, utilizando metodologias ágeis e tradicionais"
 f27f69441aea,12,"*Desejável:* ""Certificações em Inteligência Artificial, Cloud Computing, Governança de IA, Gestão de Projetos (PMP, Scrum, SAFe) ou Arquitetura de Soluções"
+f31d466de99e,1,"Experiência prévia na liderança de equipes de dados ou engenharia, com responsabilidade pelo desenvolvimento de pessoas, gestão de prioridades e entrega de resultados"
+f31d466de99e,2,"Conhecimento prático do ecossistema Azure e Databricks, incluindo PySpark, SQL e serviços de dados relacionados"" — **Databricks**"
+f31d466de99e,3,idem — **Azure**
+f31d466de99e,4,idem — **PySpark**
+f31d466de99e,5,idem — **SQL**
+f31d466de99e,6,Experiência com orquestração de pipelines em Azure Data Factory e/ou Airflow
+f31d466de99e,7,…e compreensão de padrões de integração por APIs
+f31d466de99e,8,Conhecimento de arquiteturas lakehouse ou integração de dados…
+f31d466de99e,9,…e serviços de mensageria ou processamento de eventos
+f31d466de99e,10,"Visão de produto e habilidade para transformar objetivos de negócio em estratégia, roadmap e entregas priorizadas"
+f31d466de99e,11,"Garantir… confiabilidade, escalabilidade, qualidade, segurança, governança, observabilidade e controle de custos"" (responsabilidade)"
+f31d466de99e,12,"Estabelecer práticas de ciclo de vida dos dados, incluindo modelagem, documentação, gestão de acessos, monitoramento e resposta a incidentes"" (responsabilidade)"
+f31d466de99e,13,"Alinhar prioridades… traduzindo necessidades entre públicos técnicos e não técnicos em diferentes áreas, contextos culturais e nacionalidades"" (responsabilidade)"
+f31d466de99e,14,Inglês fluente para conduzir reuniões… com stakeholders de nível global
+f31d466de99e,15,"*Diferencial:* ""Experiência liderando equipes distribuídas em organizações globais ou ambientes multiculturais"
+f31d466de99e,16,"*Diferencial:* ""Vivência com arquiteturas de dados em escala, produtos de dados e modelos de compartilhamento via plataformas de mercado ou internas"
+f31d466de99e,17,"*Diferencial:* ""Conhecimento de plataformas de streaming, mensageria e arquiteturas orientadas a eventos"
+f31d466de99e,18,"*Diferencial:* ""Familiaridade com AKS, Kubernetes, práticas de plataforma, FinOps ou otimização de custos em cloud"
 f9cd1a2c5ddd,1,"Experiência em People Analytics, HR Analytics, Business Intelligence ou áreas relacionadas à análise de dados aplicada à gestão de pessoas"
 f9cd1a2c5ddd,2,"Conhecimento sólido em Power BI, Python, Excel avançado e ferramentas de análise e visualização de dados"
 f9cd1a2c5ddd,3,"Conhecimento atualizado em inteligência artificial, incluindo suas aplicações práticas em análise de dados, automação e eficiência operacional"
