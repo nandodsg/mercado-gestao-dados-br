@@ -119,6 +119,25 @@ id_publico,ordem,texto
 06382d0010af,18,"Diferencial: ""plataformas cloud (Azure, GCP ou AWS)"
 06382d0010af,19,"Diferencial: ""Data Products e Analytics Engineering"
 06382d0010af,20,"Diferencial: ""setor de beleza, skincare e bens de consumo"
+07325606f3e1,1,"Experiência consolidada em posições de liderança de Inteligência Artificial, Data & AI, AI Engineering ou desenvolvimento de soluções tecnológicas avançadas"
+07325606f3e1,2,Histórico comprovado na concepção e implantação de soluções corporativas de IA em ambientes de produção
+07325606f3e1,3,"Conhecimento sólido de Inteligência Artificial Generativa, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) e arquiteturas de agentes de IA"
+07325606f3e1,4,"Experiência com arquitetura de dados, integração de sistemas corporativos, APIs e plataformas de nuvem"
+07325606f3e1,5,"Capacidade de definir estratégias de adoção de IA orientadas a resultados de negócio, eficiência operacional e geração de valor"
+07325606f3e1,6,"Experiência na liderança de equipes multidisciplinares envolvendo AI Engineers, Data Engineers, arquitetos e especialistas de negócio"
+07325606f3e1,7,"Conhecimento de práticas de LLMOps, MLOps, avaliação de modelos, observabilidade e operação de soluções de IA em produção"
+07325606f3e1,8,"Vivência em governança de IA, segurança da informação, privacidade de dados e gestão de riscos associados a sistemas inteligentes"
+07325606f3e1,9,Capacidade de traduzir desafios complexos de negócio em arquiteturas de solução e iniciativas tecnicamente viáveis
+07325606f3e1,10,"Experiência no relacionamento com CIOs, CTOs, CDOs e executivos responsáveis por transformação digital e inovação"
+07325606f3e1,11,"Capacidade de estruturar business cases, avaliar viabilidade tecnológica e demonstrar retorno sobre investimentos em IA"
+07325606f3e1,12,"Perfil executivo, consultivo, com profundidade técnica, orientação a resultados e forte capacidade de liderança"
+07325606f3e1,13,"*Diferencial* — ""Experiência na liderança de programas de IA em grandes organizações ou consultorias de tecnologia"
+07325606f3e1,14,"*Diferencial* — ""Histórico de implantação de soluções baseadas em IA Generativa e sistemas de agentes em ambientes corporativos"
+07325606f3e1,15,"*Diferencial* — ""Vivência com soluções de missão crítica e arquiteturas de dados complexas"
+07325606f3e1,16,"*Diferencial* — ""Experiência em setores regulados, especialmente serviços financeiros, saúde ou indústria"
+07325606f3e1,17,"*Diferencial* — ""Conhecimento de plataformas e ecossistemas de IA em AWS, Azure, Oracle Cloud ou Google Cloud"
+07325606f3e1,18,"*Diferencial* — ""Experiência na construção de ofertas comerciais e modelos de entrega de serviços de IA"
+07325606f3e1,19,"*Diferencial* — ""Inglês avançado ou fluente"
 077d8cd28ddc,1,Coordenar um time de 4 profissionais
 077d8cd28ddc,2,sistemas de dados que impactam 800+ usuários e rodas 24/7
 077d8cd28ddc,3,"Garantir a saúde operacional de dashboards críticos que alimentam decisões de lideranças sênior (diretores, VPs)"
@@ -344,6 +363,17 @@ id_publico,ordem,texto
 2133d6fc1983,13,Leading a data science team to impact the business
 2133d6fc1983,14,Managing CX Fintech stakeholders from Brazil and Mexico
 2133d6fc1983,15,Supporting the development of new business lines with data
+233c4a23ab5b,1,"Liderar a estratégia e o portfólio de Inteligência Artificial na diretoria de Franquias, escalando soluções agênticas e conversacionais (como o chatbot SophIA) para gerar ganho de GMV e produtividade"
+233c4a23ab5b,2,"governar o ciclo de vida dos agentes, controlar custos de cloud/tokens e mitigar riscos de alucinação"
+233c4a23ab5b,3,"Conduzir a transformação cultural da diretoria e do time comercial para adoção de dados e IA em escala, estruturando redes de multiplicadores, trilhas de letramento e ritos de engajamento, acompanhados por KPIs de uso (DAU/MAU)"
+233c4a23ab5b,4,"Sustentar e simplificar a arquitetura analítica (...) reestruturação das bases de dados, o aumento de granularidade, a implementação de camadas semânticas e a redução de ferramentas dispersas para garantir fonte única da verdade"
+233c4a23ab5b,5,"Dirigir o desenvolvimento e a sustentação de modelos preditivos, prescritivos e econométricos (...) para reduzir a dispersão de performance entre os franqueados"
+233c4a23ab5b,6,"Garantir a democratização e a confiabilidade dos dados na ponta (Telemetria 360, Self-Service de dados e IA para a rede), assegurando acuracidade nos indicadores, rastreabilidade de processos críticos (como repasses)"
+233c4a23ab5b,7,"Atuar como elo estratégico entre as áreas de negócio (Comercial, Planejamento, Treinamentos e Marketing Regional) e os times de Tecnologia e Dados, garantindo o alinhamento do roadmap, a priorização de demandas"
+233c4a23ab5b,8,"Gerir, desenvolver e engajar um time multidisciplinar de especialistas e analistas de dados, equilibrando a alocação entre sustentação (BAU) e inovação, estruturando planos de sucessão/backup"
+233c4a23ab5b,9,Visão de Negócio e Estratégia: Perfil analítico e holístico (...) transformar dados em frentes de alto impacto
+233c4a23ab5b,10,"Sólida bagagem em arquitetura de dados e analytics (ferramentas de BI, GCP, Engenharia de Dados, Data Science e Produtos Digitais), além de curadoria ativa e aplicação prática de Inteligência Artificial para ganho de produtividade"
+233c4a23ab5b,11,"Excelente capacidade de articulação, negociação e construção de alianças em diferentes níveis organizacionais, traduzindo temas técnicos complexos de forma clara e inspiradora para fóruns executivos e times"
 2356fcd62fea,1,Experiência prévia em liderança ou coordenação de times de Data Analytics ou Análise de Dados
 2356fcd62fea,2,Sólido domínio de SQL e modelagem de dados para analytics
 2356fcd62fea,3,"Experiência com ferramentas de BI e visualização de dados (ex.: Power BI, Looker, Tableau ou similares)"
@@ -421,6 +451,24 @@ id_publico,ordem,texto
 2f7a7a4bc6d9,5,"nossa equipe de dados em São Paulo, que está em fase de crescimento"
 2f7a7a4bc6d9,6,stack / tecnologia da equipe — **não declarada**
 2f7a7a4bc6d9,7,nível / senioridade do cargo — **não declarado**
+309d8430da85,1,"Experiência em liderança de equipes, projetos ou iniciativas relacionadas a auditoria, dados, analytics, tecnologia, inovação ou transformação digital"
+309d8430da85,2,"Experiência na implementação ou evolução de soluções envolvendo análise de dados, automação, auditoria contínua ou inteligência artificial"
+309d8430da85,3,"Auditoria contínua"" e ""monitoramento automatizado … identificação de anomalias"" (responsabilidade)"
+309d8430da85,4,Conhecimento em estratégia e governança de dados
+309d8430da85,5,"Conhecimento em analytics, visualização de dados e indicadores de desempenho"
+309d8430da85,6,"Capacidade de conduzir iniciativas multidisciplinares envolvendo auditoria, negócio e tecnologia"
+309d8430da85,7,"Conhecimento dos principais conceitos de governança, gerenciamento de riscos e controles internos"
+309d8430da85,8,Conhecimento das Normas Globais de Auditoria Interna do The IIA
+309d8430da85,9,Capacidade de comunicação executiva e influência junto a diferentes públicos e níveis organizacionais
+309d8430da85,10,"Responsabilidade: ""Gerenciar o Programa de Avaliação e Melhoria da Qualidade (QAIP)"" / ""Plano Anual baseado em riscos"
+309d8430da85,11,"Diferencial: ""Certificação CIA (Certified Internal Auditor) ativa ou em andamento"
+309d8430da85,12,"Diferencial: ""Experiência em programas de transformação digital ou inovação corporativa"
+309d8430da85,13,"Diferencial: ""Conhecimento em Power BI, SQL, Azure, Databricks ou plataformas semelhantes"
+309d8430da85,14,"Diferencial: ""Experiência com desenvolvimento de dashboards, produtos de dados, modelos analíticos e automação de processos"
+309d8430da85,15,"Diferencial: ""Conhecimento em IA generativa, agentes de IA e governança de IA"
+309d8430da85,16,"Diferencial: ""Conhecimento em COBIT, COSO, ISO 31000, ISO/IEC 42001 e frameworks relacionados"
+309d8430da85,17,"Diferencial: ""Experiência com ferramentas de gestão de auditoria, como TeamMate+ ou similares"
+309d8430da85,18,"Diferencial: ""Inglês intermediário ou avançado"
 322d2c7e5ca0,1,"gestão de MIS, BI, Planejamento ou Inteligência Operacional"
 322d2c7e5ca0,2,Liderar o time de MIS… desenvolvimento técnico e gestão de performance
 322d2c7e5ca0,3,"indicadores de Contact Center, Operações de Atendimento ou Experiência do Cliente"
@@ -452,6 +500,32 @@ id_publico,ordem,texto
 34913b6fb876,20,"Setores de alto volume transacional e dados em tempo real (aviação, varejo, fintech, telecom)"
 34913b6fb876,21,"Vivência com Claude, GPT ou outras plataformas de IA generativa em produção"
 34913b6fb876,22,Experiência liderando transições de arquitetura de dados — de ambientes legados ou orientados a BI para plataformas modernas de data products
+37c6f3d7c711,1,"Definir e executar o roadmap da plataforma de dados: lakehouse, ingestão, processamento, catálogo, observabilidade e ambientes de desenvolvimento e produção"
+37c6f3d7c711,2,Conduzir a evolução da arquitetura para nuvem com interoperabilidade (padrões de saúde como FHIR e OMOP)
+37c6f3d7c711,3,"Projetar, construir e operar os pipelines de ingestão dos sistemas-fonte (ERPs SAP e TOTVS…) … carga em lote, captura incremental por CDC ou streaming de eventos … idempotência, tratamento de evolução de schema"
+37c6f3d7c711,4,"Modelar e disponibilizar dados … em arquitetura medalhão (bronze, prata e ouro) e como produtos de dados com dono e contrato definidos, usando modelagem dimensional na camada ouro e uma camada semântica única de métricas"
+37c6f3d7c711,5,"Garantir acesso por perfil e autoatendimento com segurança: RBAC/ABAC, segurança em nível de linha e coluna, mascaramento, pseudonimização e anonimização … SSO e trilha de auditoria, em linha com a LGPD"
+37c6f3d7c711,6,"Responder pela qualidade e pela observabilidade dos pipelines … SLAs e SLOs definidos por produto de dados, testes automatizados no CI, alertas, documentação, catálogo e linhagem"
+37c6f3d7c711,7,"Definir padrões de engenharia (código, versionamento, CI/CD, infraestrutura como código) e conduzir as revisões técnicas"
+37c6f3d7c711,8,"Conduzir a sustentação: incidentes, chamados classificados e passagem documentada dos projetos para a operação"
+37c6f3d7c711,9,Gerir o custo de nuvem e licenças (FinOps) e os contratos com fornecedores de plataforma e integradores
+37c6f3d7c711,10,"Manter a base técnica para operação de modelos e agentes de IA em produção (MLOps e LLMOps, dados para RAG)"
+37c6f3d7c711,11,"Liderar coordenadores e tech leads, desenvolver o time técnico e reter engenheiros de dados"
+37c6f3d7c711,12,"Experiência sólida em engenharia ou arquitetura de dados (referência: 10 anos ou mais), com pelo menos 3 anos gerindo times técnicos com coordenadores ou tech leads"
+37c6f3d7c711,13,"Experiência prática na construção e operação de plataformas de dados em nuvem (AWS, Azure ou GCP), com domínio de arquitetura lakehouse (preferencialmente Databricks/Delta Lake) e camadas de dados (bronze, prata e ouro)"
+37c6f3d7c711,14,"Histórico comprovado de integração de sistemas-fonte (como ERPs SAP e TOTVS, bancos transacionais, APIs e arquivos) em lote e por eventos/CDC"
+37c6f3d7c711,15,"Domínio de engenharia de software aplicada a dados: Python, SQL avançado, processamento distribuído (ex.: Spark), orquestração e transformação (ex.: Airflow, dbt), versionamento (Git), CI/CD, observabilidade e garantia de SLAs"
+37c6f3d7c711,16,Conhecimento sólido em modelagem de dados para consumo analítico e produtos de dados (modelagem dimensional e arquitetura em camadas)
+37c6f3d7c711,17,"Experiência com segurança, controle de acesso, privacidade e LGPD aplicados a dados sensíveis, incluindo sustentação, gestão de incidentes e passagem de projetos para operação"
+37c6f3d7c711,18,"Capacidade de comunicação e articulação técnica para alinhar engenharia, BI, governança, segurança e áreas de negócio na priorização de entregas"
+37c6f3d7c711,19,"diferencial ""integração e consolidação de bases de dados em ambientes com muitos sistemas legados ou após fusões e aquisições (M&A)"
+37c6f3d7c711,20,"diferencial ""Experiência no setor de saúde … LIS, HIS … HL7 FHIR, OMOP, LOINC, TISS e TUSS"
+37c6f3d7c711,21,"diferencial ""modelos federados ou hub-and-spoke na entrega de dados para áreas de negócio"
+37c6f3d7c711,22,"diferencial ""Atuação prática com FinOps … e gestão técnica de contratos com fornecedores e integradores"
+37c6f3d7c711,23,"diferencial ""Repertório prático para suportar modelos e agentes de IA em produção (MLOps/LLMOps, bases para RAG e integração com plataformas de IA…)"
+37c6f3d7c711,24,"diferencial ""Conhecimento de Data Vault, governança técnica/catálogo (ex.: Unity Catalog, Microsoft Purview, OpenMetadata) ou infraestrutura como código (Terraform/CloudFormation)"
+37c6f3d7c711,25,"diferencial ""Noções de ontologias e engenharia de conhecimento aplicadas à saúde"
+37c6f3d7c711,26,"diferencial ""Certificações relevantes em nuvem ou dados (Databricks, AWS, Azure ou GCP), pós-graduação/MBA e inglês avançado"
 3832d8774b1f,1,"Liderar e orientar a equipe de engenharia de dados, garantindo o planejamento e a execução das atividades diárias"
 3832d8774b1f,2,"Experiência em coordenação de equipes ou projetos na área de dados (engenharia de dados, analytics ou BI)"
 3832d8774b1f,3,"Monitorar e controlar a execução de malhas de dados (pipelines), identificando falhas e assegurando a correção imediata dos incidentes"
@@ -790,6 +864,20 @@ id_publico,ordem,texto
 5760a6c0a513,11,"Marketing Analytics, Customer Analytics, CRM Analytics ou segmentação de clientes"
 5760a6c0a513,12,"Data Quality, Data Observability e Data Governance Frameworks"
 5760a6c0a513,13,iniciativas de monetização de dados e serviços analíticos
+5b5baebd1a5f,1,"Experiência em Inteligência de Mercado, preferencialmente com atuação prévia em posições de coordenação"
+5b5baebd1a5f,2,"Vivência em gestão, desenvolvimento e liderança de equipes"
+5b5baebd1a5f,3,"Experiência no segmento de varejo, preferencialmente alimentar, com atuação em supermercados, hipermercados, atacarejo ou clubes de compras"
+5b5baebd1a5f,4,"Conhecimento em análises de mercado, market share, performance de categorias e comportamento do consumidor"
+5b5baebd1a5f,5,"Experiência na interface com áreas comerciais e lideranças executivas, com capacidade de transformar dados em recomendações estratégicas"
+5b5baebd1a5f,6,"Histórico de condução de projetos estratégicos, com autonomia, visão analítica e foco em resultados"
+5b5baebd1a5f,7,Conhecimento em indicadores de mercado e performance comercial
+5b5baebd1a5f,8,"Familiaridade com ferramentas e bases de dados de mercado, como NielsenIQ, Scanntech, Kantar e similares"
+5b5baebd1a5f,9,Excel e PowerPoint em nível avançado
+5b5baebd1a5f,10,Conhecimento em Power BI e ferramentas de visualização de dados
+5b5baebd1a5f,11,"Habilidade para cruzar informações internas e externas, transformando dados em insights estratégicos"
+5b5baebd1a5f,12,Conhecimento em metodologias de pesquisa quantitativa e qualitativa
+5b5baebd1a5f,13,"Diferencial: ""Conhecimento em SQL e experiência com manipulação de grandes bases de dados"
+5b5baebd1a5f,14,"Diferencial: ""Inglês avançado"
 5b6b571fdc3b,1,"**R01** — ""Experiência mínima de seis anos em Compliance, Ética ou Governança"
 5b6b571fdc3b,2,"**R02** — ""preferencialmente em uma organização multinacional ou em um escritório de advocacia de grande porte"
 5b6b571fdc3b,3,"**R03** — ""Conhecimento aprofundado de governança e gestão de dados"
@@ -1222,6 +1310,28 @@ id_publico,ordem,texto
 85212bc6edb2,10,"Dif.: ""CDPs, CRMs e ferramentas de automação de marketing"
 85212bc6edb2,11,"Dif.: ""domínios de dados de marketing… segmentação de consumidores"
 85212bc6edb2,12,"Dif.: ""empresas de CPG"
+86bb97d7d40e,1,Proven track record managing engineering teams
+86bb97d7d40e,2,Strong communication skills and the ability to influence and align teams across technical and non-technical audiences
+86bb97d7d40e,3,"Decision-making confidence with a track record of making timely, well-informed decisions in ambiguous or high-pressure situations"
+86bb97d7d40e,4,Deep expertise in AI/ML engineering or data science and hands-on experience in at least one area below
+86bb97d7d40e,5,Designing and deploying scalable AI systems in production
+86bb97d7d40e,6,Building and optimizing machine learning models for real-world applications
+86bb97d7d40e,7,"Developing high-quality, maintainable code in Python (and ideally PySpark and SQL)"
+86bb97d7d40e,8,"Demonstrated expertise in developing products leveraging advanced AI services (OpenAI's GPT, Google's Gemini, AWS Bedrock, etc.)"
+86bb97d7d40e,9,"Model development, optimization, and deployment"
+86bb97d7d40e,10,"Data engineering concepts, ETL processes, and data pipeline architectures"
+86bb97d7d40e,11,Batch vs. streaming approaches and trade-offs
+86bb97d7d40e,12,"Working with transactional and analytical databases (Redshift, BigQuery, Athena, etc.)"
+86bb97d7d40e,13,"Cloud platforms (AWS, GCP, Azure) for deploying AI services and managing cloud resources"
+86bb97d7d40e,14,Containerization (Docker) and orchestration (Kubernetes)
+86bb97d7d40e,15,"CI/CD tools and processes (GitLab CI, GitHub Actions, Jenkins)"
+86bb97d7d40e,16,"Monitoring and logging solutions for AI systems (Prometheus, Grafana, DataDog)"
+86bb97d7d40e,17,"Security and compliance awareness, understanding data protection, privacy regulations, and ethical AI considerations relevant to fintech"
+86bb97d7d40e,18,"*Bonus* — ""Experience in financial services, fintech, or payments"
+86bb97d7d40e,19,"*Bonus* — ""Experience leading through organizational change or scaling teams"
+86bb97d7d40e,20,"*Bonus* — ""Familiarity with AWS-specific solutions (Lambda, Kinesis, EMR, SageMaker, etc.)"
+86bb97d7d40e,21,"*Bonus* — ""Background in mentoring or developing leaders"
+86bb97d7d40e,22,"*Bonus* — ""Experience in fast-growing startup environments"
 871d66b1329d,1,"gestão direta de um time de 8 a 10 cientistas de dados e engenheiros de Machine Learning de níveis pleno, sênior e especialista"
 871d66b1329d,2,Experiência mínima de 5 anos em liderança formal de times de Ciência de Dados ou Machine Learning
 871d66b1329d,3,"Histórico de formação de pessoas, incluindo contratações e promoções de profissionais para níveis sênior e especialista"
@@ -1316,6 +1426,24 @@ id_publico,ordem,texto
 8e4e2a6e08ca,13,"Diferencial: ""Vivência com Customer Analytics e análise comportamental"
 8e4e2a6e08ca,14,"Diferencial: ""Experiência em construção de produtos de dados e ecossistemas self-service analytics"
 8e4e2a6e08ca,15,"Diferencial: ""Conhecimento do mercado financeiro e de estratégias de canais físicos e digitais"
+92729e629021,1,"Build and lead a newly created team of data and applied scientists … attracting, developing, and retaining talent"
+92729e629021,2,"regular 1:1s, ongoing coaching, actionable feedback, and individual career development plans, setting clear expectations and managing performance"
+92729e629021,3,"Partner with product managers, engineering managers, architects, AI scientists, linguists … to shape and execute the applied AI and data science strategy"
+92729e629021,4,"scalable AI capabilities for multilingual enterprise scenarios, including machine translation, large language models, evaluation systems, and agentic AI"
+92729e629021,5,"robust practices for experimentation, model and AI-output evaluation, quality assurance, responsible AI, and the transition from research and prototypes into reliable production"
+92729e629021,6,"Take ownership of the team's priorities and outcomes, balancing innovation with product delivery … measurable value"
+92729e629021,7,"substantial professional experience in data science, machine learning, or applied AI"
+92729e629021,8,"Demonstrated experience leading and developing technical teams, with a solid focus on coaching, talent development, collaboration"
+92729e629021,9,"Strong technical expertise in machine learning and modern AI technologies, such as natural language processing, large language models, foundation models, and agentic AI, with the ability to provide technical direction and challenge solutions"
+92729e629021,10,"Experience taking data science and AI solutions from experimentation into production, with a solid knowledge of evaluation, quality, scalability, responsible AI, and the end-to-end machine learning lifecycle"
+92729e629021,11,"Ability to translate complex or ambiguous business problems into a clear technical direction and to work successfully across product, engineering, architecture"
+92729e629021,12,Impressive communication and influencing skills … technical and nontechnical audiences
+92729e629021,13,Full professional proficiency in English
+92729e629021,14,"*Skills listadas* — ""Model training, deep learning, feature engineering"
+92729e629021,15,"*Skills listadas* — ""semantic retrieval"
+92729e629021,16,"*Skills listadas* — ""data engineering"
+92729e629021,17,"*Skills listadas* — ""agentic orchestration, AI-assisted development, context engineering, AI-Assisted Automation and Prototyping"
+92729e629021,18,"*Skills listadas* — ""AI output quality assurance, ethical AI, AI Adoption Capability"
 92d70e27d5fc,1,"Experiência em Data Governance, Data Management, Data Quality"
 92d70e27d5fc,2,"definição de políticas, padrões, processos e frameworks de Governança"
 92d70e27d5fc,3,"Data Quality, Metadata Management, Data Catalog, Data Lineage e Data Stewardship"
@@ -1663,6 +1791,20 @@ c0b4d1c89c87,7,Capacidade de comunicação executiva e gestão de stakeholders e
 c0b4d1c89c87,8,"contexto: ""migração […] de **workloads de CRM e campanhas de marketing** de Teradata para Databricks"
 c0b4d1c89c87,9,"contexto: ""uma das maiores instituições financeiras da América Latina"
 c0b4d1c89c87,10,"contexto: ""Apoiar a aplicação de soluções de Inteligência Artificial e automação no ciclo de desenvolvimento e gestão do projeto"
+c3c61b9a8640,1,"Desenvolver e implementar políticas, procedimentos e padrões para garantir a qualidade, integridade, segurança e conformidade dos dados"
+c3c61b9a8640,2,"Supervisionar a coleta, armazenamento, organização e disseminação de dados, garantindo a conformidade com regulamentações"
+c3c61b9a8640,3,"Análise de dados para identificar tendências, padrões e insights … apoiar a tomada de decisões estratégicas"
+c3c61b9a8640,4,Supervisionar a implementação e manutenção de soluções de BI … relatórios e análises eficazes aos stakeholders
+c3c61b9a8640,5,Colaborar com equipes de negócios para entender requisitos de BI
+c3c61b9a8640,6,"Explorar e implementar técnicas de IA, como machine learning e processamento de linguagem natural"
+c3c61b9a8640,7,Desenvolver modelos de IA para automatizar processos de qualidade de dados
+c3c61b9a8640,8,… detecção de fraudes
+c3c61b9a8640,9,… previsão de tendências
+c3c61b9a8640,10,Colaborar com equipes multifuncionais para promover uma cultura de dados
+c3c61b9a8640,11,"Liderar e orientar uma equipe de analistas de dados, garantindo o desenvolvimento profissional"
+c3c61b9a8640,12,Monitorar métricas de desempenho e qualidade de dados
+c3c61b9a8640,13,"Ferramentas de ETL, Databases, Estruturas de Dados, Ferramentas de BI"
+c3c61b9a8640,14,Experiência em atividades similares
 c69f6b9fe932,1,You will lead a team of data engineers
 c69f6b9fe932,2,"Recruit, encourage, and grow a top-notch engineering team"" · ""Hiring and talent development"" · ""Coaching and mentoring engineers"
 c69f6b9fe932,3,"Partner with customer teams, help see opportunities, gather requirements, and lead a technology roadmap and vision for the team"
