@@ -95,6 +95,11 @@ id_publico,ordem,fonte_url,fonte_nota
 2356fcd62fea,4,"https://www.glassdoor.com.br/Sal%C3%A1rio/Conexa-Sa%C3%BAde-Rio-De-Janeiro-Sal%C3%A1rios-EI_IE3516340.0,12_IL.13,27_IC2402386.htm","Glassdoor BR, Conexa Saúde — Rio de Janeiro, cargo genérico 'Coordenador': R$ 72 mil–151 mil/ano com 5 salários. NÃO serve de âncora (menos de 10 salários e cargo genérico)"
 2356fcd62fea,5,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados,"Robert Half Guia Salarial 2026, Gerente de Dados (nível ACIMA deste, referência só de contraste): R$ 22.700–37.950/mês base"
 2356fcd62fea,6,https://www.salario.com.br/profissao/coordenador-de-business-intelligence/rj/,"salario.com.br: detalhamento por estado (RJ) bloqueado pra visitante — só o panorama Brasil é público. Consultado em 2026-10-03, base CAGED atualizada em 03/09/2026"
+2580d4277e33,1,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados/sao-paulo,"Gerente de Dados SP, projeção 2027: P25 24.900 · P50 32.250 · P75 41.550 (período não dito na página; proxy)"
+2580d4277e33,2,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados,Gerente de Dados nacional 2027: P25 23.650 · P50 30.650 · P75 39.450
+2580d4277e33,3,https://www.salario.com.br/profissao/gerente-de-operacao-de-tecnologia-da-informacao-cbo-142515/sao-paulo-sp/,"Gerente de Operação de TI (CBO 1425-15), SP, média CAGED R$ 21.573, atualizado 03/12/2026 (proxy)"
+2580d4277e33,4,https://www.infojobs.com.br/vaga-de-gerente-servicos-ti-em-sao-paulo__11844924.aspx,"um anúncio de Gerente de Serviços de TI SP, PJ R$ 12–15 mil (trecho de busca)"
+2580d4277e33,5,"https://www.glassdoor.com.br/Sal%C3%A1rios/gerente-de-servi%C3%A7os-de-ti-sal%C3%A1rio-SRCH_KO0,27.htm",HTTP 403; sem número lido
 28a8cdd17cd4,1,https://www.vagas.com.br/mapa-de-carreiras/cargos/coordenador-de-inteligencia-de-mercado,"Coordenador de Inteligência de Mercado: R$ 6.400 / 8.900 (mediana nacional) / 10.900, base CLT mensal"
 28a8cdd17cd4,2,https://canaltech.com.br/mercado/salario-de-r-19-mil-guia-mostra-as-profissoes-de-tecnologia-em-alta-em-2026/,Robert Half 2026 (proxy): Especialista de BI P75 R$ 21.200; Coordenador de Sistemas P75 R$ 21.600
 28a8cdd17cd4,3,https://www.infojobs.com.br/salario/gerente-inteligencia-mercado,"Gerente de Inteligência de Mercado SP ~R$ 4.066 (7 salários) — amostra pequena, descartada"
@@ -193,6 +198,10 @@ id_publico,ordem,fonte_url,fonte_nota
 4a40d62842e0,2,https://www.roberthalf.com/br/pt/vagas-detalhes/coordenadora-de-sistemas,"Robert Half 2027, nacional: p25 13.300 · p50 17.300 · p75 22.300 (periodicidade não declarada na página; guia BR é mensal — inferência)"
 4a40d62842e0,3,https://www.roberthalf.com/br/pt/vagas-detalhes/coordenadora-de-sistemas/campinas,"Robert Half 2027, Campinas: p25 13.550 · p50 17.700 · p75 22.750"
 4a40d62842e0,4,https://www.vagas.com.br/mapa-de-carreiras/cargos/coordenador-de-sistemas,"autodeclarado: < 7.800 cidade pequena, média 10.800, > 13.400 grande centro"
+4ae047fb9097,1,https://www.roberthalf.com/br/pt/vagas-detalhes/coordenadora-de-sistemas/sao-paulo,"proxy: Coordenador(a) de Sistemas SP, P25 13.600 / P50 17.700 / P75 22.800; página não diz moeda/periodicidade/base"
+4ae047fb9097,2,https://www.glassdoor.com/Interview/Carrefour-Interview-E3118-RVW77503975.htm,"Glassdoor Carrefour: só entrevistas, sem salário do cargo"
+4ae047fb9097,3,https://br.indeed.com/cmp/Carrefour/salaries,Indeed Carrefour: só cargos operacionais/analista (até ~R$ 5.122); não serve de âncora
+4ae047fb9097,4,https://www.vagas.com.br/mapa-de-carreiras/cargos/coordenador-de-engenharia,"Coordenador de Engenharia genérico (mediana nacional R$ 10.200) — não é dados, descartado como proxy"
 4c1f124fb9d7,1,"https://www.glassdoor.com.br/Sal%C3%A1rios/gerente-de-bi-sal%C3%A1rio-SRCH_KO0,13.htm","Gerente de BI, Brasil, média R$ 15,1k, P25–P75 R$ 10,3k–20,5k"
 4ff571270a64,1,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados/sao-paulo,"Mercado, cargo e cidade: Gerente de Dados, São Paulo, Guia Salarial 2027 — P25 R$ 24.900 · P50 R$ 32.250 · P75 R$ 41.550 (base mensal). Âncora §10.1 usada."
 4ff571270a64,2,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados,"Mesmo cargo, nacional, Guia 2027 — P25 R$ 23.650 · P50 R$ 30.650 · P75 R$ 39.450."
@@ -218,6 +227,10 @@ id_publico,ordem,fonte_url,fonte_nota
 5760a6c0a513,4,"https://www.glassdoor.com.br/Sal%C3%A1rios/coordenador-de-dados-sal%C3%A1rio-SRCH_KO0,20.htm","Coordenador de Dados, Brasil: média R$ 16.100/mês, p25 11.471, p75 20.167, até mar/2026 (HTTP 403; snippet de busca)"
 5760a6c0a513,5,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados,"Robert Half Guia Salarial 2026, Gerente de Dados (nível acima, teto de referência): p25 22.700, p50 29.450, p75 37.950"
 5760a6c0a513,6,https://www.glassdoor.com.br/Sal%C3%A1rio/Klavi-Sal%C3%A1rios-E7036267.htm,"página de salários da Klavi (27 salários na base): NÃO OBTIDA — HTTP 403 na leitura automática, sem browser em modo rotina"
+5b40c0d017a6,1,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados/sao-paulo,"Gerente de Dados, São Paulo, Guia 2027: P25 24.900 · P50 32.250 · P75 41.550"
+5b40c0d017a6,2,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados,"Gerente de Dados, nacional, Guia 2027: P25 23.650 · P50 30.650 · P75 39.450"
+5b40c0d017a6,3,https://www.glassdoor.com.br/Entrevista/Shopee-Entrevista-E1263091-RVW78913281.htm,"Glassdoor Shopee: só relatos de entrevista, sem salário de gerente de dados"
+5b40c0d017a6,4,https://br.indeed.com/cmp/Shopee/salaries,Indeed Shopee: só cargos de logística (403 na leitura direta)
 5b5baebd1a5f,1,https://www.vagas.com.br/mapa-de-carreiras/cargos/coordenador-de-inteligencia-de-mercado,"Coordenador de Inteligência de Mercado, nacional: mín R$ 6.400 · mediana R$ 8.900 · máx R$ 10.900; reportado em currículos, sem nº de salários nem tipo"
 5b5baebd1a5f,2,https://www.roberthalf.com/br/pt/vagas-detalhes/coordenadora-de-planejamento-g/sao-paulo,"proxy Coordenador(a) de Planejamento (G), SP, guia 2027: P25 14.700 / mediana 18.400 / P75 22.050; página não diz moeda, período nem se é base"
 5b5baebd1a5f,3,https://www.roberthalf.com/br/pt/vagas-detalhes/coordenadora-de-inteligencia-de-mercado-pm/sao-paulo,cargo exato (P/M) em SP: página sem valores
@@ -457,6 +470,12 @@ b9f166d0606b,2,https://www.catho.com.br/profissoes/coordenador-de-business-intel
 b9f166d0606b,3,"https://www.glassdoor.com.br/Sal%C3%A1rios/s%C3%A3o-paulo-sp-coordenador-dados-sal%C3%A1rio-SRCH_IL.0,12_IC2479061_KO13,30.htm","proxy Coordenador de Dados SP: P25 R$ 12.583 · P75 R$ 20.667 (87 salários; snippet de 2026-10-09, página 403)"
 b9f166d0606b,4,https://canaltech.com.br/mercado/salario-de-r-19-mil-guia-mostra-as-profissoes-de-tecnologia-em-alta-em-2026/,"Robert Half 2026 nacional: Especialista de BI P25 12,7k/P50 16,5k/P75 21,2k; Gerente de BI 19,4k/25,2k/32,5k"
 b9f166d0606b,5,https://www.infojobs.com.br/spar-brasil/salarios,EVER: Coordenador de Trade Marketing R$ 4.500 (10 salários); nenhum cargo de BI
+bafaccec90c3,1,"https://www.glassdoor.com.br/Sal%C3%A1rios/s%C3%A3o-paulo-coordenador-de-business-intelligence-sal%C3%A1rio-SRCH_IL.0,9_IM1009_KO10,46.htm","Coordenador de BI, São Paulo: base média R$ 12 mil/mês, faixa R$ 5–15 mil, 6 salários (snippet; página 403)"
+bafaccec90c3,2,"https://www.glassdoor.com.br/Sal%C3%A1rios/coordenador-de-business-intelligence-bi-sal%C3%A1rio-SRCH_KO0,39.htm","Coordenador de BI, Brasil: base média R$ 10 mil/mês, 16 salários (snippet)"
+bafaccec90c3,3,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-bi/sao-paulo,Gerente de BI SP: P25 R$ 19.600 – P75 R$ 32.850 (nível acima)
+bafaccec90c3,4,https://www.roberthalf.com/br/pt/vagas-detalhes/analista-de-bi-senior,Analista de BI Sênior nacional: P25 R$ 10.900 – P75 R$ 18.250 (nível abaixo)
+bafaccec90c3,5,https://www.salario.com.br/profissao/analista-de-people-analytics-cbo-211220/,"Analista de People Analytics, Sudeste: média R$ 11.564/mês (nível abaixo)"
+bafaccec90c3,6,https://br.indeed.com/cmp/C&A/salaries,"C&A: só cargos de loja (R$ 1.715–4.918), não serve de âncora"
 bfbf2275a4cc,1,https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf,"Michael Page 2026 — Gerente de Data Science: peq/méd R$ 24–32 mil, grande R$ 27–40 mil (base mensal)"
 bfbf2275a4cc,2,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados/sao-paulo,Robert Half — Gerente de Dados SP (proxy de cargo): P25 24.900 · P50 32.250 · P75 41.550
 bfbf2275a4cc,3,https://www.levels.fyi/t/data-science-manager/locations/greater-sao-paulo,"Levels.fyi — Data Science Manager Grande SP: mediana total R$ 36.033/mês, 14 salários (total comp, não âncora)"
@@ -548,6 +567,10 @@ ef601e1daee2,1,https://www.roberthalf.com/br/pt/vagas-detalhes/coordenadora-de-p
 ef601e1daee2,2,https://www.vagas.com.br/mapa-de-carreiras/cargos/coordenador-de-planejamento-comercial,"proxy Coordenador de Planejamento Comercial, nacional autodeclarado: 7.500 / 9.100 / 11.500"
 ef601e1daee2,3,https://www.levels.fyi/companies/pagbank/salaries.md,"PagBank, todos os cargos BR, mediana TC US$ 40.202/ano — não serve de âncora"
 ef601e1daee2,4,"https://www.glassdoor.com.br/Sal%C3%A1rios/pagbank-coordenador-sal%C3%A1rio-SRCH_IE1335500_KO0,7_KE8,19.htm",HTTP 403 — não obtido
+ef677813ad8d,1,https://www.vagas.com.br/mapa-de-carreiras/cargos/gerente-de-inteligencia-de-mercado,"Gerente de Inteligência de Mercado, nacional: R$ 9.000 / mediana 13.000 / 17.400; base e nº de salários não informados"
+ef677813ad8d,2,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-trade-marketing-g/sao-paulo,"proxy: Gerente de Trade Marketing (G), SP, 2027: P25 17.850 · P50 26.250 · P75 32.050"
+ef677813ad8d,3,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-marketing-g/sao-paulo,"proxy: Gerente de Marketing (G), SP, 2027: P25 22.600 · P50 32.550 · P75 39.900"
+ef677813ad8d,4,"https://www.glassdoor.com.br/Sal%C3%A1rios/s%C3%A3o-paulo-gerente-de-intelig%C3%AAncia-de-mercado-sal%C3%A1rio-SRCH_IL.0,9_IM1009_KO10,42.htm","HTTP 403, sem número"
 ef85be178155,1,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados/sao-paulo,"Robert Half 2026, Gerente de Dados, Sao Paulo: P25 23.900 / P50 31.000 / P75 39.950 mensal"
 ef85be178155,2,https://www.roberthalf.com/br/pt/vagas-detalhes/gerente-de-dados/campinas,"Robert Half 2026, Gerente de Dados, Campinas: mesmos P25/P50/P75 de SP (a pagina repete os numeros da regiao)"
 ef85be178155,3,"https://www.glassdoor.com.br/Sal%C3%A1rios/gerente-de-dados-salario-SRCH_KO0,16.htm","Glassdoor, Gerente de Dados Brasil: P25 18.333 / media 24.292 / P75 30.333 / P90 ~38.5k — lido no indice de busca; a pagina devolveu HTTP 403 e nao foi conferida"

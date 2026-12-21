@@ -395,6 +395,18 @@ id_publico,ordem,texto
 2356fcd62fea,19,"Atuação próxima a times de Produto, Design e Engenharia"
 2356fcd62fea,20,"Conhecimento em governança de dados, qualidade, catálogo ou data lineage"
 2356fcd62fea,21,Experiência em estruturar times ou processos de analytics em contextos de crescimento
+2580d4277e33,1,Liderar operações e equipes especializadas em Data & Analytics
+2580d4277e33,2,Gerenciar contratos
+2580d4277e33,3,"indicadores, rentabilidade"
+2580d4277e33,4,"relacionamento com clientes"" / ""clientes corporativos"
+2580d4277e33,5,"Garantir qualidade, eficiência operacional e evolução contínua dos serviços"
+2580d4277e33,6,"Atuar na expansão de negócios, estruturação de soluções"
+2580d4277e33,7,"Gerenciar diferentes modelos de entrega, incluindo projetos, squads, AMS e alocação de profissionais"
+2580d4277e33,8,Experiência sólida em gestão de serviços de TI e operações de tecnologia
+2580d4277e33,9,"Conhecimento do ecossistema de dados, incluindo engenharia de dados, BI e Advanced Analytics"
+2580d4277e33,10,Vivência em gestão financeira
+2580d4277e33,11,"Capacidade de liderança, negociação e desenvolvimento de pessoas"
+2580d4277e33,12,Inglês e espanhol intermediários
 28a8cdd17cd4,1,"Coordenar a rotina dos analistas seniores, assegurando a qualidade das entregas, o cumprimento dos prazos e a evolução técnica da equipe"" / ""feedbacks estruturados e planos de crescimento"
 28a8cdd17cd4,2,"Distribuir e priorizar demandas, gerenciar a capacidade operacional e atuar na remoção de gargalos"
 28a8cdd17cd4,3,"Supervisionar a elaboração de análises de mercado, cenários competitivos e monitoramento de players do setor de energia elétrica"
@@ -789,6 +801,26 @@ id_publico,ordem,texto
 4a40d62842e0,4,"Apoiar a comunicação entre as áreas usuárias e a equipe técnica, facilitando o alinhamento das necessidades do negócio"
 4a40d62842e0,5,Experiência: Necessário experiência
 4a40d62842e0,6,"Perfil organizado e colaborativo, com atenção à integração entre sistemas e dados"
+4ae047fb9097,1,"Liderar e desenvolver pessoas: acompanhar a evolução individual, realizar feedbacks, apoiar planos de carreira e estimular o crescimento técnico da equipe"
+4ae047fb9097,2,"Gerenciar prioridades e entregas: organizar o backlog, equilibrando projetos estratégicos, demandas de sustentação, capacidade do time, prazos e riscos"
+4ae047fb9097,3,"Garantir excelência técnica: acompanhar a construção e evolução de pipelines de ingestão e modelagem de dados, assegurando qualidade, performance e governança"
+4ae047fb9097,4,"Impulsionar a melhoria contínua: acompanhar incidentes, SLAs e monitoramento, conduzindo análises de causa raiz"
+4ae047fb9097,5,Conectar tecnologia e negócio: atuar em parceria com stakeholders e demais times
+4ae047fb9097,6,"Fortalecer boas práticas de engenharia: promover versionamento, CI/CD, code review, testes, documentação e observabilidade"
+4ae047fb9097,7,Apoiar decisões técnicas e arquiteturais: ... eficiência operacional e otimização de custos (FinOps)
+4ae047fb9097,8,"Evoluir a squad: participar de recrutamento, onboarding, avaliação de desempenho e condução dos rituais ágeis"
+4ae047fb9097,9,Experiência em liderança ou coordenação de equipes técnicas ... com responsabilidade sobre pessoas e entregas
+4ae047fb9097,10,"Conhecimento em Google Cloud Platform (GCP), especialmente BigQuery, Cloud Storage e Cloud Composer (Airflow)"
+4ae047fb9097,11,"Experiência com modelagem de dados e Analytics Engineering (Dataform, dbt ou ferramentas similares)"
+4ae047fb9097,12,Vivência com metodologias ágeis e gestão de backlog (Jira ou ferramentas similares)
+4ae047fb9097,13,"Experiência com sustentação de ambientes de dados, incluindo gestão de incidentes, SLAs e monitoramento de pipelines"
+4ae047fb9097,14,"Desejável: ""Experiência no segmento de varejo ou em ambientes com alto volume de dados transacionais"
+4ae047fb9097,15,"Desejável: ""captura de dados (CDC), mensageria e processamento de dados em streaming"
+4ae047fb9097,16,"Desejável: ""Vivência com FinOps, otimização de custos e eficiência no uso de recursos em nuvem"
+4ae047fb9097,17,"Desejável: ""automação e aplicação de agentes de IA em soluções de dados"
+4ae047fb9097,18,"Desejável: ""Certificações Google Cloud, como Professional Data Engineer"
+4ae047fb9097,19,"Desejável: ""Experiência prática e sólida em Engenharia de Dados, especialmente na construção, manutenção e evolução de pipelines"
+4ae047fb9097,20,"Desejável: ""Domínio de SQL e familiaridade com Python"
 4c1f124fb9d7,1,Definir e implementar a estratégia de BI e Analytics
 4c1f124fb9d7,2,Liderar e desenvolver a equipe de BI
 4c1f124fb9d7,3,"qualidade, segurança, organização e governança dos dados"
@@ -864,6 +896,22 @@ id_publico,ordem,texto
 5760a6c0a513,11,"Marketing Analytics, Customer Analytics, CRM Analytics ou segmentação de clientes"
 5760a6c0a513,12,"Data Quality, Data Observability e Data Governance Frameworks"
 5760a6c0a513,13,iniciativas de monetização de dados e serviços analíticos
+5b40c0d017a6,1,liderar uma equipe de 6 profissionais que atuam em análise de dados e engenharia de dados
+5b40c0d017a6,2,Responsável pelo desenvolvimento técnico e profissional da equipe
+5b40c0d017a6,3,Identificar proativamente oportunidades de automatização de processos operacionais… liderar sua implementação de ponta a ponta
+5b40c0d017a6,4,"Levantar requisitos de negócio com os stakeholders e traduzi-los em escopos técnicos claros, desenhos de solução e entregáveis"
+5b40c0d017a6,5,"Liderar análises de dados avançadas para diagnosticar problemas complexos, identificar causas-raiz"
+5b40c0d017a6,6,"Supervisionar o desenho e o desenvolvimento de pipelines de dados, modelos de dados e processos de ETL"
+5b40c0d017a6,7,referência técnica hands-on em SQL avançado
+5b40c0d017a6,8,"e Python, revisando código"" / ""SQL e Python (avançado)"
+5b40c0d017a6,9,"experiência com ferramentas de visualização de dados (por exemplo, Power BI, Looker ou similares)"
+5b40c0d017a6,10,Coordenar o desenvolvimento de dashboards e de frentes de análise com IA
+5b40c0d017a6,11,"Gerenciar o portfólio de projetos da equipe, incluindo planejamento, priorização, prazos, riscos"
+5b40c0d017a6,12,"Apresentar resultados, insights e recomendações à alta gestão, com data storytelling consistente"
+5b40c0d017a6,13,Identificar e implementar oportunidades de IA na equipe
+5b40c0d017a6,14,"Experiência em análise de dados e/ou engenharia de dados, liderando equipes ou projetos de dados"
+5b40c0d017a6,15,contexto: time de Operações (e-commerce / logística)
+5b40c0d017a6,16,Idioma: Inglês avançado
 5b5baebd1a5f,1,"Experiência em Inteligência de Mercado, preferencialmente com atuação prévia em posições de coordenação"
 5b5baebd1a5f,2,"Vivência em gestão, desenvolvimento e liderança de equipes"
 5b5baebd1a5f,3,"Experiência no segmento de varejo, preferencialmente alimentar, com atuação em supermercados, hipermercados, atacarejo ou clubes de compras"
@@ -1767,6 +1815,23 @@ b9f166d0606b,11,Conhecimento em Trade Marketing e indicadores comerciais
 b9f166d0606b,12,Google BigQuery e/ou Azure
 b9f166d0606b,13,Automação de processos e Inteligência Artificial
 b9f166d0606b,14,Chatbots e automação de distribuição de relatórios
+bafaccec90c3,1,Experiência com gestão de pessoas
+bafaccec90c3,2,"Excel avançado: Tabelas dinâmicas, Power Query, fórmulas complexas (ÍNDICE/CORRESP, SOMASES, MATRIZ), tratamento de bases grandes"
+bafaccec90c3,3,Power Automate: construção e automações de fluxo em ambientes microsoft
+bafaccec90c3,4,"Power BI: Modelagem (estrelas, relacionamentos, medidas e colunas calculadas); DAX intermediário/avançado (CALCULATE, FILTER, contexto de linha/filas, time intelligence); Power Query/M para ETL; parâmetros e funções customizadas; Performance (redução de cardinalidade, incremental refresh, otimização de medidas); Publicação, Gateway, segurança em nível de linha (RLS), e governança de workspaces"
+bafaccec90c3,5,"SQL intermediário: JOINs, CTEs, subqueries, agregações, janelas (ROW_NUMBER, SUM OVER), boas práticas de consultas para consumo no Power BI"
+bafaccec90c3,6,Python para data wrangling (pandas) e integração com APIs/SaaS de RH
+bafaccec90c3,7,"Fundamentos de dados: modelagem dimensional (fato/dimensão), qualidade de dados, linhagem, metadados"
+bafaccec90c3,8,"Estatística aplicada: amostragem, correlação, regressão linear simples, testes A/B básicos, indicadores de dispersão"
+bafaccec90c3,9,"Data storytelling: práticas de visualização (leituras visuais, escolha adequada de gráficos, rótulos, cores, acessibilidade)"
+bafaccec90c3,10,"Boas práticas de documentação: dicionário de métricas, glossário, playbooks de atualização, versionamento"
+bafaccec90c3,11,"pensamento analítico e crítico, comunicação clara com não-técnicos, autonomia e organização, … parceria, colaboração e … foco em impacto, ética e confidencialidade"
+bafaccec90c3,12,"Definição e manutenção de métricas e KPIs de RH (ex.: headcount, turnover, absenteísmo, tempo de contratação, diversidade, mobilidade interna, engajamento)"
+bafaccec90c3,13,"Tratamento e preparação de dados … a partir de planilhas, sistemas de RH e, futuramente, do data lake"" · ""Parceria com TI/Engenharia de Dados para especificar e consumir camadas do data lake (datasets, esquemas, partições, segurança)"
+bafaccec90c3,14,"Automação de rotinas (atualização de relatórios, pipelines de dados, schedules/gateway)"
+bafaccec90c3,15,"Data quality & governança: garantir consistência de bases, dicionário de dados, lineage e controles de acesso"
+bafaccec90c3,16,"Análises exploratórias e estatísticas (tendências, correlações, segmentações, cohort, testes básicos)"
+bafaccec90c3,17,Storytelling com dados: traduzir insights para público executivo e áreas clientes de RH/Negócio
 bfbf2275a4cc,1,Experiência prévia em posição de liderança em Data Science / Analytics
 bfbf2275a4cc,2,Liderar e desenvolver o time de Data Scientists e Analytics
 bfbf2275a4cc,3,"Definir visão, roadmap e prioridades de projetos de dados"
@@ -2100,6 +2165,29 @@ ef601e1daee2,16,"Estatística aplicada, testes A/B ou mensuração de impacto.""
 ef601e1daee2,17,"Python ou outras ferramentas de análise."" (desejável)"
 ef601e1daee2,18,"Modelos preditivos, segmentação ou propensão."" (desejável)"
 ef601e1daee2,19,"Vivência em meios de pagamento, adquirência, bancos ou varejo."" (desejável)"
+ef677813ad8d,1,"Experiência mínima de 5 anos em Inteligência de Mercado, Planejamento Estratégico, Business Intelligence, Analytics ou áreas de Performance"
+ef677813ad8d,2,"Experiência em posições de liderança, com gestão de equipes e desenvolvimento de profissionais"
+ef677813ad8d,3,"Experiência comprovada em análise de mercado, comportamento do consumidor, tendências, concorrência e indicadores de performance"
+ef677813ad8d,4,"Vivência em empresas de bens de consumo (FMCG), preferencialmente na indústria de alimentos e bebidas."
+ef677813ad8d,5,"Experiência com análise de dados de mercado e utilização de informações provenientes de institutos de pesquisa, como NielsenIQ, Kantar, Scanntech ou similares."
+ef677813ad8d,6,"Experiência na construção de indicadores, dashboards, relatórios gerenciais e apresentações executivas para suporte à tomada de decisão."
+ef677813ad8d,7,"Vivência na interface com áreas de Marketing, Trade Marketing, Comercial e Planejamento Estratégico."
+ef677813ad8d,8,"Conhecimento avançado em Inteligência de Mercado, análise competitiva, tendências de consumo e comportamento do shopper."
+ef677813ad8d,9,"Domínio de indicadores de mercado, como Market Share, Sell In, Sell Out, distribuição numérica e ponderada, penetração, preço médio, volume e participação por categoria."
+ef677813ad8d,10,"Conhecimento em ferramentas de Business Intelligence e visualização de dados, especialmente Power BI."
+ef677813ad8d,11,Conhecimento avançado em Excel e análise de bases de dados.
+ef677813ad8d,12,"Conhecimento em metodologias de análise estatística, estudos de mercado, pesquisas quantitativas e qualitativas e segmentação de consumidores."
+ef677813ad8d,13,"Conhecimento em análise de performance comercial e de Marketing, incluindo ROI, KPIs, rentabilidade e eficiência de investimentos."
+ef677813ad8d,14,"Capacidade de estruturar modelos analíticos, indicadores e relatórios para acompanhamento de resultados e identificação de oportunidades."
+ef677813ad8d,15,"Conhecimento em ferramentas e plataformas de pesquisa de mercado, como NielsenIQ, Kantar, Scanntech ou similares."
+ef677813ad8d,16,Familiaridade com ferramentas de inteligência artificial e automação aplicadas à análise de dados e geração de insights.
+ef677813ad8d,17,"Conhecimento em planejamento estratégico, gestão de projetos e metodologias de melhoria contínua."
+ef677813ad8d,18,"Gerenciar o relacionamento com institutos de pesquisa, consultorias e fornecedores de dados"" (responsabilidade)"
+ef677813ad8d,19,"Garantir a integração de diferentes fontes de dados internos e externos"" (responsabilidade)"
+ef677813ad8d,20,"Diferencial: ""Experiência na implementação ou evolução de estruturas de Inteligência de Mercado e Performance."
+ef677813ad8d,21,"Diferencial: ""Experiência com ferramentas de análise de dados, como SQL, Python ou outras linguagens"
+ef677813ad8d,22,"Diferencial: ""Inglês avançado."
+ef677813ad8d,23,"Diferencial: ""Conhecimento sobre dinâmica do varejo alimentar, canais de distribuição, comportamento do shopper e estratégias de Go-to-Market."
 ef85be178155,1,Excellent level of English C1 or above
 ef85be178155,2,Proven team leadership skills with a hands-on approach
 ef85be178155,3,"Lead cross-functional teams, including data scientists, engineers, and analytics specialists"
